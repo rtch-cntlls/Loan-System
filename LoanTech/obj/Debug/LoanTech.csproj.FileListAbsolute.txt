@@ -1,0 +1,17 @@
+C:\Users\hansi\Desktop\C#\LoanTech\LoanTech\bin\Debug\LoanTech.exe.config
+C:\Users\hansi\Desktop\C#\LoanTech\LoanTech\bin\Debug\LoanTech.exe
+C:\Users\hansi\Desktop\C#\LoanTech\LoanTech\bin\Debug\LoanTech.pdb
+C:\Users\hansi\Desktop\C#\LoanTech\LoanTech\obj\Debug\LoanTech.csproj.AssemblyReference.cache
+C:\Users\hansi\Desktop\C#\LoanTech\LoanTech\obj\Debug\LoanTech.Form1.resources
+C:\Users\hansi\Desktop\C#\LoanTech\LoanTech\obj\Debug\LoanTech.Properties.Resources.resources
+C:\Users\hansi\Desktop\C#\LoanTech\LoanTech\obj\Debug\LoanTech.csproj.GenerateResource.cache
+C:\Users\hansi\Desktop\C#\LoanTech\LoanTech\obj\Debug\LoanTech.csproj.CoreCompileInputs.cache
+C:\Users\hansi\Desktop\C#\LoanTech\LoanTech\obj\Debug\LoanTech.exe
+C:\Users\hansi\Desktop\C#\LoanTech\LoanTech\obj\Debug\LoanTech.pdb
+C:\Users\hansi\Desktop\C#\LoanTech\LoanTech\bin\Debug\database.mdf
+C:\Users\hansi\Desktop\C#\LoanTech\LoanTech\bin\Debug\database_log.ldf
+C:\Users\hansi\Desktop\C#\LoanTech\LoanTech\obj\Debug\LoanTech.Form2.resources
+C:\Users\hansi\Desktop\C#\LoanTech\LoanTech\obj\Debug\LoanTech.Form3.resources
+C:\Users\hansi\Desktop\C#\LoanTech\LoanTech\obj\Debug\LoanTech.Form4.resources
+C:\Users\hansi\Desktop\C#\LoanTech\LoanTech\obj\Debug\LoanTech.login.resources
+C:\Users\hansi\Desktop\C#\LoanTech\LoanTech\obj\Debug\LoanTech.home.resources
